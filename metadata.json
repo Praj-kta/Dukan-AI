@@ -1,0 +1,6 @@
+{
+  "name": "DukanAI — All-in-One Shop Automation",
+  "description": "Smart retail POS, inventory, Marathi/Hindi Udhaari ledger, supplier tracking, invoice OCR, WhatsApp bills, and voice-assisted shop management.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
